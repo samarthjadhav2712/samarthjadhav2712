@@ -23,11 +23,11 @@ const samarth = {
     role: "Full Stack Web Developer",
     currentFocus: ["Data Structures & Algorithms", "Cloud Technologies"],
     techStack: {
-        frontend: ["React", "Redux", "HTML5", "CSS3", "Bootstrap", "Tailwind"],
+        frontend: ["React", "Redux", "Bootstrap", "Tailwind","Framer Motion","GSAP"],
         backend: ["Node.js", "Express.js"],
-        database: ["MongoDB"],
+        database: ["MongoDB","MySql"],
         tools: ["Git", "Postman", "Figma", "Framer"],
-        cloud: ["Google Cloud Platform"]
+        cloud: ["Azure Cloud Platform"]
     },
     languages: ["JavaScript", "C", "C++"],
     lifePhilosophy: "Code. Learn. Repeat. 🔄"
